@@ -1,0 +1,18 @@
+/* Theme + utilities only (no preflight), so it does not reset the host app's styles. */
+@import "tailwindcss/theme" layer(theme);
+@import "tailwindcss/utilities" layer(utilities);
+@source "./";
+
+/*
+ * Design tokens. Override any of these in your app to re-theme every component:
+ *   :root { --fui-primary: oklch(0.55 0.2 150); }
+ */
+@theme {
+  --color-fui-primary: var(--fui-primary, oklch(0.5 0.2 260));
+  --color-fui-primary-foreground: var(--fui-primary-foreground, oklch(0.99 0 0));
+  --color-fui-danger: var(--fui-danger, oklch(0.58 0.22 27));
+  --color-fui-border: var(--fui-border, oklch(0.9 0 0));
+  --color-fui-muted: var(--fui-muted, oklch(0.96 0 0));
+  --color-fui-muted-foreground: var(--fui-muted-foreground, oklch(0.45 0 0));
+  --radius-fui: var(--fui-radius, 0.5rem);
+}
